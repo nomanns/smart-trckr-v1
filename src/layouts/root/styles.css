@@ -1,0 +1,14 @@
+.root-container {
+  padding: 0.8rem;
+  display: grid;
+  grid-template-rows: 5rem 1fr;
+  gap: 0.6rem;
+  height: 100%;
+  width: 100%;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 22rem 1fr;
+  gap: 0.6rem;
+}

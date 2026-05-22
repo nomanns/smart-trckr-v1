@@ -1,0 +1,64 @@
+.nav-container {
+  width: 22rem;
+  height: 100%;
+  background-color: var(--bg-surface);
+  /* border-right: 1px solid var(--border-muted); */
+  box-sizing: border-box;
+  border-radius: 0.6rem;
+}
+
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  border-radius: 4px;
+  transition: all var(--transition-speed) var(--transition-ease);
+}
+
+/* Clean SVG Icon Integration */
+.nav-icon {
+  stroke-width: 2px;
+  color: var(--border-color);
+  transition: transform var(--transition-speed) var(--transition-ease);
+}
+
+/* Hover State: Subtle brightness shift */
+.nav-link:hover {
+  color: var(--text-main);
+  background-color: var(--bg-main);
+  border-color: var(--border-muted);
+}
+
+.nav-link:hover .nav-icon {
+  transform: translateX(2px);
+  /* Premium micro-interaction */
+}
+
+/* Active State: The Premium Inversion Effect */
+.nav-link.active {
+  color: var(--btn-text);
+  /* Swaps text color dynamically based on theme */
+  background-color: var(--btn-bg);
+  /* Dark solid block in Light mode, White in Dark mode */
+  border-color: var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-link.active .nav-icon {
+  color: var(--btn-text);
+  transform: none;
+  /* Keeps the active indicator completely steady */
+}

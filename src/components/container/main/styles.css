@@ -1,0 +1,6 @@
+.main-container {
+  background-color: var(--bg-surface);
+  border-radius: 0.6rem;
+  padding: 0.5rem;
+  background-color: var(--bg-main);
+}
